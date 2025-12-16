@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mini-Social Feed</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <header class="navbar">
+      <h1 class="logo">MiniConnect</h1>
+      <nav>
+        <a href="index.html">Feed</a>
+        <a href="new-post.html" class="nav-button">✍️ Post</a>
+        <a href="profile.html">Profile</a>
+      </nav>
+    </header>
+
+    <main class="container">
+      <section class="new-post-form card">
+        <h2>What's on your mind?</h2>
+        <textarea placeholder="Share your thoughts..."></textarea>
+        <button class="primary-btn">Share</button>
+      </section>
+
+      <section id="posts-container" class="feed-section">
+        <h2>Timeline</h2>
+
+        <div class="post-card card">
+          <div class="post-header">
+            <img
+              src="https://via.placeholder.com/40"
+              alt="User Avatar"
+              class="avatar"
+            />
+            <div class="post-info">
+              <a href="profile.html" class="username">@JaneDoe</a>
+              <span class="timestamp">2 hours ago</span>
+            </div>
+          </div>
+          <div class="post-content">
+            <p>
+              Just finished setting up the basic HTML and CSS for my mini-social
+              app! Excited to dive into the Express.js backend next. 🔥
+            </p>
+          </div>
+          <div class="post-actions">
+            <button class="action-btn like-btn">❤️ 12 Likes</button>
+            <button class="action-btn comment-btn">💬 5 Comments</button>
+          </div>
+        </div>
+
+        <div class="post-card card">
+          <div class="post-header">
+            <img
+              src="https://via.placeholder.com/40"
+              alt="User Avatar"
+              class="avatar"
+            />
+            <div class="post-info">
+              <a href="profile.html" class="username">@DevGuy</a>
+              <span class="timestamp">1 day ago</span>
+            </div>
+          </div>
+          <div class="post-content">
+            <p>
+              Learning Mongoose schemas today. Foreign keys in NoSQL are
+              conceptually interesting!
+            </p>
+          </div>
+          <div class="post-actions">
+            <button class="action-btn like-btn">❤️ 3 Likes</button>
+            <button class="action-btn comment-btn">💬 1 Comment</button>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <script src="js/main.js"></script>
+  </body>
+</html>

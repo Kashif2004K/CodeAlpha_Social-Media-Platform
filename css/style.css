@@ -1,0 +1,160 @@
+/* --- Global Resets & Variables --- */
+:root {
+  --primary-color: #3f51b5; /* Indigo */
+  --primary-dark: #303f9f;
+  --background-light: #f4f7f6;
+  --text-color: #333;
+  --card-bg: #fff;
+  --border-color: #ddd;
+  --font-family: "Roboto", sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: var(--font-family);
+  background-color: var(--background-light);
+  color: var(--text-color);
+  line-height: 1.6;
+}
+
+/* --- Container & Layout --- */
+.container {
+  max-width: 800px;
+  margin: 20px auto;
+  padding: 0 15px;
+}
+
+/* --- Navigation Bar --- */
+.navbar {
+  background-color: var(--card-bg);
+  border-bottom: 1px solid var(--border-color);
+  padding: 10px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+.logo {
+  color: var(--primary-color);
+  font-size: 1.8em;
+  font-weight: 700;
+}
+
+.navbar a {
+  text-decoration: none;
+  color: var(--text-color);
+  padding: 8px 15px;
+  transition: color 0.2s;
+}
+
+.navbar a:hover {
+  color: var(--primary-color);
+}
+
+/* --- Buttons --- */
+.primary-btn,
+.nav-button,
+.action-btn {
+  background-color: var(--primary-color);
+  color: white;
+  border: none;
+  padding: 8px 15px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: 700;
+  transition: background-color 0.2s;
+}
+
+.primary-btn:hover,
+.nav-button:hover,
+.action-btn:hover {
+  background-color: var(--primary-dark);
+}
+
+.action-btn {
+  background-color: transparent;
+  color: var(--text-color);
+  border: 1px solid var(--border-color);
+  padding: 5px 10px;
+  margin-right: 10px;
+}
+.action-btn.like-btn {
+  color: var(--primary-color);
+}
+
+/* --- Cards (General) --- */
+.card {
+  background-color: var(--card-bg);
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  padding: 20px;
+  margin-bottom: 20px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+}
+
+/* --- Post Card Styling --- */
+.post-card {
+  /* Inherits from .card */
+}
+
+.post-header {
+  display: flex;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.avatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  margin-right: 10px;
+  object-fit: cover;
+}
+
+.username {
+  font-weight: 700;
+  color: var(--primary-color);
+  text-decoration: none;
+  display: block;
+}
+
+.timestamp {
+  font-size: 0.8em;
+  color: #888;
+}
+
+.post-content p {
+  margin-bottom: 15px;
+}
+
+.post-image {
+  max-width: 100%;
+  height: auto;
+  border-radius: 5px;
+  margin-top: 10px;
+}
+
+.post-actions {
+  border-top: 1px solid #eee;
+  padding-top: 10px;
+  display: flex;
+  gap: 10px;
+}
+
+/* --- New Post Form --- */
+.new-post-form textarea {
+  width: 100%;
+  min-height: 100px;
+  padding: 10px;
+  border: 1px solid var(--border-color);
+  border-radius: 5px;
+  margin-bottom: 10px;
+  resize: vertical;
+  font-family: var(--font-family);
+}
